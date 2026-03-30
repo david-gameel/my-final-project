@@ -1,0 +1,21 @@
+@if (isLoading()) {
+    <h1 class="bg-info ">Is Loading Ya user</h1>
+    <div class="spinner-border text-info" role="status">
+  <span class="visually-hidden">Loading...</span>
+</div>
+} @else if (myerror()) {
+    <h2 class="bg-danger">Error Ya User</h2>
+} @else {
+    <div class="container">
+<div class="row mt-4">
+         @for (product of products(); track product) {
+           <div class="col-lg-3 col-md-6 col-sm-12 text-center">
+        <img [src]="product.images[0]" alt="" class="w-100 h-75" [routerLink]="['/singleProduct',product.id]">
+        <h2>{{product.title}}</h2>
+        <!-- <button class="btn btn-success" [routerLink]="['/products',category]">All Products</button>   -->
+    </div>
+    }
+</div>
+
+</div>
+}

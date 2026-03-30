@@ -1,0 +1,9 @@
+<div class="container-fluid vh-100 bg-light">
+    <form  class="container" [formGroup]="loginForm" (ngSubmit)="testSubmit()">
+        <label for="userName">User Name :</label>
+        <input type="text" name="" id="userName" class="form-control" formControlName="username">
+        <label for="password">Password :</label>
+        <input type="text" name="" id="password" class="form-control" formControlName="password">
+        <button class="btn btn-success mt-3" >Login</button>
+    </form>
+</div>

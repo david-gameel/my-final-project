@@ -1,0 +1,39 @@
+<nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <img src="/AUC_Press_logo.jpg" 
+     class="navbar-brand logo-hover" 
+     routerLink="home" 
+     title="Return to Homepage"
+     alt="AUC_Press_logo" height="40"> 
+     
+    <!-- <a class="navbar-brand" href="#" routerLink="home">AUC Press</a> -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+         @if (myLogin) {
+               <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#" routerLink="home" routerLinkActive="bg-success">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#" routerLink="category" routerLinkActive="bg-success">Category</a>
+        </li>
+         } @else {
+    <li class="nav-item">
+          <a class="nav-link" href="#" routerLink="register" routerLinkActive="bg-success">Register</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#" routerLink="login" routerLinkActive="bg-success">Login</a>
+        </li>
+         }
+    
+      </ul>
+   
+    </div>
+  @if (myLogin){
+      <button class="btn btn-outline-success" (click)="logout()" >LogOut</button> 
+  }
+
+  </div>
+</nav>

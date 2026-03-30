@@ -1,0 +1,18 @@
+<div class="container-fluid vh-100 bg-light">
+    <form  class="container" [formGroup]="registerForm" (ngSubmit)="testSubmit()">
+        <label for="firstName">First Name :</label>
+        <input type="text" name="" id="fname" class="form-control" formControlName="fname">
+        <label for="firstName">Last Name :</label>
+        <input type="text" name="" id="lname" class="form-control" formControlName="lname">
+
+        <label for="age">Age  :</label>
+        <input type="number" name="" id="fname" class="form-control" formControlName="age">
+
+        <label for="email">Email :</label>
+        <input type="email" name="" id="email" class="form-control" formControlName="email">
+
+        <label for="password">Password :</label>
+        <input type="text" name="" id="password" class="form-control" formControlName="password">
+        <button class="btn btn-success mt-3" >Register</button>
+    </form>
+</div>

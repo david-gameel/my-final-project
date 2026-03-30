@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"> <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AUC Press Books - Clone</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="home.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#"><img src="Images/AUC_Press_logo.jpg" alt="" style="width: 30%;"></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">كلمة وصوت</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">المكتبات</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            الموسوعة
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">الغة العربية</a></li>
+            <li><a class="dropdown-item" href="#">اللغة الانجليزية</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#">الكتب التعليمية للاطفال</a></li>
+          </ul>
+        </li>
+        <!-- <li class="nav-item">
+          <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+        </li> -->
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="بحث" aria-label="Search"/>
+        <button class="btn btn-outline-success" type="submit">بحث</button>
+      </form>
+    </div>
+  </div>
+</nav>
+    </header>
+
+    <section class="hero">
+        <h1>قسم النشر بالجامعة الامريكية بالقاهرة</h1>
+        <p>دار نشر ترتبط بالجامعة الأمريكية بالقاهرة.</p>
+    </section>
+
+    <main class="container">
+        <div class="book-grid" id="book-container">
+            <div class="book-card">
+                <img src="Alhawary_MSA Grammar_Cover_Final.jpg" alt="Book Cover">
+                <div class="book-info">
+                    <h3>Modern Standard Arabic Grammar</h3>
+                    <p>A comprehencive reference and guide <br><br></p>
+                    <a href="#" class="btn">المزيد</a>
+                </div>
+            </div>
+            <div class="book-card">
+                <img src="9781649032737_FC.jpg" alt="Book Cover">
+                <div class="book-info">
+                    <h3>From Reading to Writing 1</h3>
+                    <p>An intermediate to advance course for Arabic heritage learners</p>
+                    <a href="#" class="btn">المزيد</a>
+                </div>
+            </div>
+            <div class="book-card">
+                <img src="9781649032744_FC.jpg" alt="Book Cover">
+                <div class="book-info">
+                    <h3>From Reading to Writing 2</h3>
+                    <p>A superior course for Arabic heritage learners <br><br> </p>
+                    <a href="#" class="btn">المزيد</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p style="text-align: center;">© 2026 David Hanna - All Rights Reserved</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="JS/AUC_Press_test_script.js"></script>
+</body>
+</html>

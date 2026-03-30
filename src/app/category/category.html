@@ -1,0 +1,17 @@
+@if (!isLoading() && categories) {
+
+<div class="container">
+<div class="row mt-4"> 
+         @for (category of categories; track category) {
+           <div class="col-lg-3 col-md-6 col-sm-12 text-center">
+        <img src="https://cdn.dummyjson.com/product-images/fragrances/chanel-coco-noir-eau-de/1.webp" alt="" class="w-100 h-75">
+        <h2>{{category}}</h2>
+        <button class="btn btn-success" [routerLink]="['/products',category]">All Products</button>   
+    </div> 
+    }
+</div>
+
+</div>
+
+
+}
